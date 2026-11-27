@@ -1,6 +1,7 @@
 import Analytics from './pages/Analytics.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Login from './pages/Login.jsx'
+import Register from './pages/Register.jsx'
 import Products from './pages/Products.jsx'
 import Settings from './pages/Settings.jsx'
 import Todos from './pages/Todos.jsx'
@@ -25,6 +26,7 @@ function App() {
   return(
     <Routes>
         <Route path='login' element={<Login/>}></Route>
+        <Route path='register' element={<Register/>}></Route>
         <Route path='/' 
           element={<ProtectedRoute>
             <DashboardLayout/>
